@@ -1061,7 +1061,7 @@ Vyřízení žádosti probíhá ve **správním řízení** podle § 19 odst. 1 
 - **inovativních léčiv** pro vzácná onemocnění (před stanovením úhrady SÚKL),
 - **léčby v zahraničí** typu CAR-T terapie, protonové radioterapie nebo experimentálních postupů.
 
-Klíčová judikatura: nález Ústavního soudu **III. ÚS 2332/16** (kazuistika dětského pacienta s SMA — léčba Spinrazou); nález **IV. ÚS 391/16** ke kritériu „jediné možnosti"; rozsudek NSS **8 Ads 95/2020-43** k procesnímu standardu rozhodnutí pojišťovny dle § 16. Ústavní soud opakovaně judikoval, že **„jediná možnost"** musí být vykládána **materiálně**, nikoliv formalisticky — tj. test, zda existuje srovnatelně účinná hrazená alternativa, nikoliv zda existuje jakákoliv jiná hrazená léčba. Pokud taková alternativa neexistuje nebo by byla pro pojištěnce výrazně méně účinná či bezpečná, je pojišťovna povinna úhradu poskytnout.
+Klíčová judikatura: nález Ústavního soudu **III. ÚS 2332/16** (kazuistika dětského pacienta s SMA — léčba Spinrazou); rozsudek NSS **7 Ads 37/2023-38** ke kritériu „jediné možnosti". Judikatura opakovaně dovodila, že **„jediná možnost"** musí být vykládána **materiálně**, nikoliv formalisticky — tj. test, zda existuje srovnatelně účinná hrazená alternativa, nikoliv zda existuje jakákoliv jiná hrazená léčba. Pokud taková alternativa neexistuje nebo by byla pro pojištěnce výrazně méně účinná či bezpečná, je pojišťovna povinna úhradu poskytnout.
 
 #### F. Kazuistika
 
@@ -1073,7 +1073,7 @@ Klíčová judikatura: nález Ústavního soudu **III. ÚS 2332/16** (kazuistika
 - *Komentované ustanovení:* § 16 (mimořádná úhrada jinak nehrazené péče při splnění dvou kumulativních podmínek — výjimečný případ a jediná možnost).
 - *Související ustanovení téhož zákona:* § 13 (rozsah hrazených služeb), § 19 odst. 1 písm. a) a odst. 5 (řízení o nároku), § 20 odst. 2 písm. e) (odvolání k revizní komisi), § 15 odst. 6–7 (úhrada léčiv).
 - *Související předpisy:* zákon o léčivech (registrace, výjimky); čl. 31 Listiny.
-- *Judikatura:* III.ÚS 2332/16 (SMA — Spinraza), IV.ÚS 391/16 (kritérium „jediné možnosti"), NSS 8 Ads 95/2020-43 (procesní standard rozhodnutí § 16) — „jediná možnost" se vykládá materiálně, nikoli formalisticky; rozhodné je, zda existuje srovnatelně účinná hrazená alternativa.
+- *Judikatura:* III.ÚS 2332/16 (SMA — Spinraza), NSS 7 Ads 37/2023-38 (kritérium „jediné možnosti") — „jediná možnost" se vykládá materiálně, nikoli formalisticky; rozhodné je, zda existuje srovnatelně účinná hrazená alternativa.
 
 **4. Subsumpce.** První podmínka (výjimečný případ) je u vzácného závažného onemocnění naplněna. Druhá podmínka („jediná možnost") se dle ústavní judikatury posuzuje **materiálně**: nestačí existence jakékoli jiné hrazené léčby, rozhodné je, zda existuje **srovnatelně účinná a bezpečná** hrazená alternativa. Pokud taková alternativa neexistuje nebo by byla výrazně méně účinná, je podmínka splněna a pojišťovna je povinna úhradu poskytnout.
 
@@ -1083,7 +1083,7 @@ Klíčová judikatura: nález Ústavního soudu **III. ÚS 2332/16** (kazuistika
 
 #### G. Protiargumenty a rizika
 
-- *Protiargument: „Existuje jiná hrazená léčba, tedy nejde o jedinou možnost."* Neutralizace: dle ústavní judikatury (III.ÚS 2332/16, IV.ÚS 391/16) se „jediná možnost" vykládá materiálně — rozhodná je srovnatelná účinnost a bezpečnost, nikoli pouhá existence jiné léčby.
+- *Protiargument: „Existuje jiná hrazená léčba, tedy nejde o jedinou možnost."* Neutralizace: dle judikatury (III.ÚS 2332/16, NSS 7 Ads 37/2023-38) se „jediná možnost" vykládá materiálně — rozhodná je srovnatelná účinnost a bezpečnost, nikoli pouhá existence jiné léčby.
 - *Protiargument: „Přípravek bez stanovené úhrady SÚKL nelze hradit."* Neutralizace: § 16 je samostatným titulem úhrady právě pro péči formálně nezařazenou; chybějící úhrada SÚKL hrazení dle § 16 nevylučuje.
 - Slabé místo: prokázání neexistence srovnatelné alternativy a očekávaného přínosu je odborně náročné; klíčové je stanovisko odborné společnosti a nákladová/klinická data.
 
@@ -1792,7 +1792,7 @@ Pro péči podle § 16 (jediná možnost) a léčiva s podmínkou souhlasu plat�
 - *Komentované ustanovení:* § 19 odst. 4 (souhlas — není správním rozhodnutím), odst. 5 (nevydání souhlasu do 15 dnů → správní řízení; řízení zahájeno dnem podání návrhu), odst. 2 (neodkladná péče bez předchozího posouzení s následnou informací ZP), odst. 1 písm. a) a f).
 - *Související ustanovení téhož zákona:* § 16 (jediná možnost), § 20 (odvolání k revizní komisi), § 53.
 - *Související předpisy:* zákon č. 500/2004 Sb. (správní řád — subsidiárně, ochrana před nečinností § 80).
-- *Judikatura:* NSS 8 Ads 95/2020-43 (citováno u § 16) — procesní standard rozhodnutí pojišťovny dle § 16/§ 19; III.ÚS 2332/16 k materiálnímu posouzení nároku.
+- *Judikatura:* III.ÚS 2332/16 k materiálnímu posouzení nároku.
 
 **4. Subsumpce.** Nevydání souhlasu do 15 dnů **neznamená zamítnutí**, nýbrž zákon stanoví, že pojišťovna **rozhodne ve správním řízení**, které se považuje za zahájené dnem podání návrhu (odst. 5). Souhlas dle odst. 4 není správním rozhodnutím. U neodkladné péče dle § 16/§ 19 odst. 1 písm. a) a f) lze péči poskytnout i bez předchozího posouzení, je-li o tom ZP bezodkladně informována (odst. 2), a ZP ji uhradí při splnění ostatních podmínek.
 
